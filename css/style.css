@@ -1,0 +1,14 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+font-family: 'Courier New', Courier, monospace;}
+
+
+
+
+
+
+.main{background: linear-gradienblue,red,white,red,green); 
+width: 100%;
+height: 100vh;}
